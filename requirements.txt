@@ -1,0 +1,11 @@
+customtkinter==5.2.2
+pillow>=10.0.0
+requests>=2.31.0
+rhino3dm>=8.17.0
+matplotlib>=3.7.0
+darkdetect>=0.8.0
+rhinoinside>=0.8.2
+comtypes>=1.4.0
+pywin32>=306; sys_platform == "win32"
+googletrans==4.0.0-rc1
+
